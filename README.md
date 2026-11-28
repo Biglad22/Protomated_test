@@ -132,8 +132,9 @@ Step: Claude's review of my submission against the full spec (item 6 above).
 ## Images
 
 ### Class relationships
+
 ![Class relationships](./medias/class_relationship.svg)
 
-![Design decision chat](./medias/chat-design-decision.png)
+![Design decision chat](./medias/design-decision.png)
 
-[Watch the design decision screencast](./medias/screencast-design-decision.webm)
+[Watch the design decision screencast](./medias/overview.webm)
