@@ -1,0 +1,1 @@
+"""Protomated test package."""

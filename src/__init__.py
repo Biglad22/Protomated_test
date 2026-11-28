@@ -1,0 +1,1 @@
+"""Protomated application package."""
